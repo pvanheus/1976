@@ -8,7 +8,8 @@
         "person": "Abduragman Allie",
         "place": "Ravensmead",
         "sex": "M",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "abduragman-allie"
     },
     {
         "age": "Unknown",
@@ -19,7 +20,8 @@
         "person": "Abel Daniso Gcwabe",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 215647200
+        "timestamp": 215647200,
+        "id": "abel-daniso-gcwabe"
     },
     {
         "age": "12",
@@ -30,7 +32,8 @@
         "person": "Abida Harris",
         "place": "George",
         "sex": "F",
-        "timestamp": 211154400
+        "timestamp": 211154400,
+        "id": "abida-harris"
     },
     {
         "age": "25",
@@ -41,7 +44,8 @@
         "person": "Abrahim Paulse",
         "place": "Sherwood Park",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "abrahim-paulse"
     },
     {
         "age": "23",
@@ -52,7 +56,8 @@
         "person": "Alec van Zyl",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "alec-van-zyl"
     },
     {
         "age": "15",
@@ -63,7 +68,8 @@
         "person": "Alfred Andrew Finch",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "alfred-andrew-finch"
     },
     {
         "age": "18",
@@ -74,7 +80,8 @@
         "person": "Alfred James Marney",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "alfred-james-marney"
     },
     {
         "age": "25",
@@ -85,7 +92,8 @@
         "person": "Andries Kamesi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "andries-kamesi"
     },
     {
         "age": "31",
@@ -96,7 +104,8 @@
         "person": "Angeline Kleinschmidt",
         "place": "Elsies River",
         "sex": "F",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "angeline-kleinschmidt"
     },
     {
         "age": "20",
@@ -107,7 +116,8 @@
         "person": "Apton Gidliza Dunga",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 218239200
+        "timestamp": 218239200,
+        "id": "apton-gidliza-dunga"
     },
     {
         "age": "23",
@@ -118,7 +128,8 @@
         "person": "Archibald Majambela",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "archibald-majambela"
     },
     {
         "age": "35",
@@ -129,7 +140,8 @@
         "person": "Basil William Nixkey",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "basil-william-nixkey"
     },
     {
         "age": "11",
@@ -140,7 +152,8 @@
         "person": "Batwa Sogibag (Sodyiba)",
         "place": "Philippi",
         "sex": "M",
-        "timestamp": 213919200
+        "timestamp": 213919200,
+        "id": "batwa-sogibag-sodyiba"
     },
     {
         "age": "16",
@@ -151,7 +164,8 @@
         "person": "Bazil David Albern",
         "place": "Elsies River",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "bazil-david-albern"
     },
     {
         "age": "34",
@@ -162,7 +176,8 @@
         "person": "Benjamin Desmond Rhula",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "benjamin-desmond-rhula"
     },
     {
         "age": "37",
@@ -173,7 +188,8 @@
         "person": "Bhanudey Dajee",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "bhanudey-dajee"
     },
     {
         "age": "25",
@@ -184,7 +200,8 @@
         "person": "Brain Komani",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "brain-komani"
     },
     {
         "age": "36",
@@ -195,7 +212,8 @@
         "person": "Cajula Mkafulo",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "cajula-mkafulo"
     },
     {
         "age": "16",
@@ -206,7 +224,8 @@
         "person": "Caroline Spasina Hoogaardt",
         "place": "Paarl",
         "sex": "F",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "caroline-spasina-hoogaardt"
     },
     {
         "age": "16",
@@ -217,7 +236,8 @@
         "person": "Charles Mervin Elliot",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "charles-mervin-elliot"
     },
     {
         "age": "16",
@@ -228,7 +248,8 @@
         "person": "Christiaan Benjamin Kamfer",
         "place": "Ravensmead",
         "sex": "M",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "christiaan-benjamin-kamfer"
     },
     {
         "age": "17",
@@ -239,7 +260,8 @@
         "person": "Christie Swart",
         "place": "Ravensmead",
         "sex": "F",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "christie-swart"
     },
     {
         "age": "49",
@@ -250,7 +272,8 @@
         "person": "Christopher Olivier",
         "place": "Kuilsrivier",
         "sex": "M",
-        "timestamp": 211240800
+        "timestamp": 211240800,
+        "id": "christopher-olivier"
     },
     {
         "age": "16",
@@ -261,7 +284,8 @@
         "person": "Christopher Appolis",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211154400
+        "timestamp": 211154400,
+        "id": "christopher-appolis"
     },
     {
         "age": "26",
@@ -272,7 +296,8 @@
         "person": "Christopher Gobile",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 209426400
+        "timestamp": 209426400,
+        "id": "christopher-gobile"
     },
     {
         "age": "15",
@@ -283,7 +308,8 @@
         "person": "Christopher Truter",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 210290400
+        "timestamp": 210290400,
+        "id": "christopher-truter"
     },
     {
         "age": "28",
@@ -294,7 +320,8 @@
         "person": "Clive Isaacs",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "clive-isaacs"
     },
     {
         "age": "Unknown",
@@ -305,7 +332,8 @@
         "person": "Cornelius Lucas",
         "place": "Mossel Bay",
         "sex": "M",
-        "timestamp": 211586400
+        "timestamp": 211586400,
+        "id": "cornelius-lucas"
     },
     {
         "age": "18",
@@ -316,7 +344,8 @@
         "person": "Cyril Ivan Limba",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "cyril-ivan-limba"
     },
     {
         "age": "24",
@@ -327,7 +356,8 @@
         "person": "Dambile Sidwell Mdayi",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "dambile-sidwell-mdayi"
     },
     {
         "age": "23",
@@ -338,7 +368,8 @@
         "person": "Daniel Mrwebi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "daniel-mrwebi"
     },
     {
         "age": "30",
@@ -349,7 +380,8 @@
         "person": "Dawood Essop",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 209772000
+        "timestamp": 209772000,
+        "id": "dawood-essop"
     },
     {
         "age": "23",
@@ -360,7 +392,8 @@
         "person": "Dennis Bantu Dlanza",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "dennis-bantu-dlanza"
     },
     {
         "age": "20",
@@ -371,7 +404,8 @@
         "person": "Douglas Majamba",
         "place": "Philippi",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "douglas-majamba"
     },
     {
         "age": "25",
@@ -382,7 +416,8 @@
         "person": "Edward Fish",
         "place": "Ravensmead",
         "sex": "M",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "edward-fish"
     },
     {
         "age": "26",
@@ -393,7 +428,8 @@
         "person": "Ellen Makaluza",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "ellen-makaluza"
     },
     {
         "age": "26",
@@ -404,7 +440,8 @@
         "person": "Errol Johnson",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 223941600
+        "timestamp": 223941600,
+        "id": "errol-johnson"
     },
     {
         "age": "18",
@@ -415,7 +452,8 @@
         "person": "Ezekiel Xolile Mosie",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "ezekiel-xolile-mosie"
     },
     {
         "age": "16",
@@ -426,7 +464,8 @@
         "person": "Faried Cook",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "faried-cook"
     },
     {
         "age": "18",
@@ -437,7 +476,8 @@
         "person": "Fetras Genu",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "fetras-genu"
     },
     {
         "age": "19",
@@ -448,7 +488,8 @@
         "person": "Gary Sandy Barnardo",
         "place": "Grassy Park",
         "sex": "M",
-        "timestamp": 203724000
+        "timestamp": 203724000,
+        "id": "gary-sandy-barnardo"
     },
     {
         "age": "21",
@@ -459,7 +500,8 @@
         "person": "Gasant Carolissen",
         "place": "Hanover Park",
         "sex": "M",
-        "timestamp": 210463200
+        "timestamp": 210463200,
+        "id": "gasant-carolissen"
     },
     {
         "age": "15",
@@ -470,7 +512,8 @@
         "person": "George Williams",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "george-williams"
     },
     {
         "age": "Unknown",
@@ -481,7 +524,8 @@
         "person": "Gladwell Maneli",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 221004000
+        "timestamp": 221004000,
+        "id": "gladwell-maneli"
     },
     {
         "age": "20",
@@ -492,7 +536,8 @@
         "person": "Glynn Petersen",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211413600
+        "timestamp": 211413600,
+        "id": "glynn-petersen"
     },
     {
         "age": "23",
@@ -503,7 +548,8 @@
         "person": "Godfrey Phetelo Zuba",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208735200
+        "timestamp": 208735200,
+        "id": "godfrey-phetelo-zuba"
     },
     {
         "age": "26",
@@ -514,7 +560,8 @@
         "person": "Golden Bakubaku",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "golden-bakubaku"
     },
     {
         "age": "27",
@@ -525,7 +572,8 @@
         "person": "Government Jelemsi",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "government-jelemsi"
     },
     {
         "age": "36",
@@ -536,7 +584,8 @@
         "person": "Grayton Sidondi",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "grayton-sidondi"
     },
     {
         "age": "16",
@@ -547,7 +596,8 @@
         "person": "Harrison Oliphant",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 215042400
+        "timestamp": 215042400,
+        "id": "harrison-oliphant"
     },
     {
         "age": "30",
@@ -558,7 +608,8 @@
         "person": "Harry Kwisomba",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "harry-kwisomba"
     },
     {
         "age": "30",
@@ -569,18 +620,20 @@
         "person": "Henry A.J.D Ferguson",
         "place": "Hanover Park",
         "sex": "M",
-        "timestamp": 210463200
+        "timestamp": 210463200,
+        "id": "henry-a-j-d-ferguson"
     },
     {
         "age": "Unknown",
         "date_of_death": "27/12/1976",
-        "detail": "Migrant clashes \u2013 24 people killed",
+        "detail": "Migrant clashes – 24 people killed",
         "latitude": -33.97907185917795,
         "longitude": 18.57559603253242,
         "person": "Henry Kwisamba",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "henry-kwisamba"
     },
     {
         "age": "16",
@@ -591,7 +644,8 @@
         "person": "Isaac Barnes",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 209772000
+        "timestamp": 209772000,
+        "id": "isaac-barnes"
     },
     {
         "age": "Unknown",
@@ -602,7 +656,8 @@
         "person": "Isaac Bezuidenhout",
         "place": "Mossel Bay",
         "sex": "M",
-        "timestamp": 211500000
+        "timestamp": 211500000,
+        "id": "isaac-bezuidenhout"
     },
     {
         "age": "32",
@@ -613,18 +668,20 @@
         "person": "Ivy Fisher",
         "place": "Langa",
         "sex": "F",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "ivy-fisher"
     },
     {
         "age": "Unknown",
         "date_of_death": "26/12/1976",
-        "detail": "Migrant clashes \u2013 24 people killed",
+        "detail": "Migrant clashes – 24 people killed",
         "latitude": -33.97805194550701,
         "longitude": 18.57640450397816,
         "person": "Jackson Gishi",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "jackson-gishi"
     },
     {
         "age": "15",
@@ -635,7 +692,8 @@
         "person": "James Mphutumi Mbali",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 218239200
+        "timestamp": 218239200,
+        "id": "james-mphutumi-mbali"
     },
     {
         "age": "19",
@@ -646,7 +704,8 @@
         "person": "Jeffrey Andrew Vermeulen",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "jeffrey-andrew-vermeulen"
     },
     {
         "age": "39",
@@ -657,7 +716,8 @@
         "person": "Joe Pakamile Magasana",
         "place": "Nyanga East",
         "sex": "M",
-        "timestamp": 221436000
+        "timestamp": 221436000,
+        "id": "joe-pakamile-magasana"
     },
     {
         "age": "35",
@@ -668,7 +728,8 @@
         "person": "John Daniels",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "john-daniels"
     },
     {
         "age": "16",
@@ -679,7 +740,8 @@
         "person": "John Davids",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "john-davids"
     },
     {
         "age": "15",
@@ -690,7 +752,8 @@
         "person": "John Jacobs",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "john-jacobs"
     },
     {
         "age": "20",
@@ -701,7 +764,8 @@
         "person": "John Opperman",
         "place": "Hanover Park",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "john-opperman"
     },
     {
         "age": "22",
@@ -712,7 +776,8 @@
         "person": "Joseph Kumalo",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 210549600
+        "timestamp": 210549600,
+        "id": "joseph-kumalo"
     },
     {
         "age": "25",
@@ -723,7 +788,8 @@
         "person": "Joseph Nxabi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "joseph-nxabi"
     },
     {
         "age": "16",
@@ -734,7 +800,8 @@
         "person": "Jurie Muller",
         "place": "Elsies River",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "jurie-muller"
     },
     {
         "age": "45",
@@ -745,7 +812,8 @@
         "person": "Karel Meyer",
         "place": "Sherwood Park",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "karel-meyer"
     },
     {
         "age": "14",
@@ -756,7 +824,8 @@
         "person": "Lawrence Buba",
         "place": "Philippi",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "lawrence-buba"
     },
     {
         "age": "26",
@@ -767,18 +836,20 @@
         "person": "Lawrence Jonas",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "lawrence-jonas"
     },
     {
         "age": "32",
         "date_of_death": "02/09/1976",
-        "detail": "\u201csuicide by hanging\u201d Arrested 02/09/1976\u00a0at 06h00. Found hanging from ceiling by a noose made of strips of blanket tied together with pieces of twine at 07.40.\u00a0The State pathologist, ruled that Mazwembe had several wounds to his body, including neck abrasions, swelling and bruising of his right cheekbone, slight swelling of the lower scrotum, several abrasions over both shoulder blades and on the left ankle.",
+        "detail": "“suicide by hanging” Arrested 02/09/1976 at 06h00. Found hanging from ceiling by a noose made of strips of blanket tied together with pieces of twine at 07.40. The State pathologist, ruled that Mazwembe had several wounds to his body, including neck abrasions, swelling and bruising of his right cheekbone, slight swelling of the lower scrotum, several abrasions over both shoulder blades and on the left ankle.",
         "latitude": -33.92759,
         "longitude": 18.4223,
         "person": "Luke Mazwembe",
         "place": "Caledon Square",
         "sex": "M",
-        "timestamp": 210463200
+        "timestamp": 210463200,
+        "id": "luke-mazwembe"
     },
     {
         "age": "25",
@@ -789,7 +860,8 @@
         "person": "M. B. A Mzwamadoda",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "m-b-a-mzwamadoda"
     },
     {
         "age": "20",
@@ -800,7 +872,8 @@
         "person": "Mava Gaya",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "mava-gaya"
     },
     {
         "age": "34",
@@ -811,7 +884,8 @@
         "person": "Maxwell Sitshongaye",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "maxwell-sitshongaye"
     },
     {
         "age": "16",
@@ -822,7 +896,8 @@
         "person": "Mazwi Mncedidi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "mazwi-mncedidi"
     },
     {
         "age": "16",
@@ -833,7 +908,8 @@
         "person": "Mervyn Jacobs",
         "place": "Elsies River",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "mervyn-jacobs"
     },
     {
         "age": "28",
@@ -844,7 +920,8 @@
         "person": "Mhlangabesi Edwin Gushamn",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "mhlangabesi-edwin-gushamn"
     },
     {
         "age": "58",
@@ -855,7 +932,8 @@
         "person": "Michael Bota",
         "place": "Nyanga East",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "michael-bota"
     },
     {
         "age": "28",
@@ -866,7 +944,8 @@
         "person": "Michael Tabalaza",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 219276000
+        "timestamp": 219276000,
+        "id": "michael-tabalaza"
     },
     {
         "age": "Unknown",
@@ -877,7 +956,8 @@
         "person": "Mncedisi Xhiphu",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 210808800
+        "timestamp": 210808800,
+        "id": "mncedisi-xhiphu"
     },
     {
         "age": "24",
@@ -888,7 +968,8 @@
         "person": "Mogamat Rushaad Davids",
         "place": "Athlone",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "mogamat-rushaad-davids"
     },
     {
         "age": "5",
@@ -899,7 +980,8 @@
         "person": "Monica Makundayi",
         "place": "Gugulethu",
         "sex": "F",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "monica-makundayi"
     },
     {
         "age": "22",
@@ -910,7 +992,8 @@
         "person": "Moses Prince",
         "place": "Matroosfontein",
         "sex": "M",
-        "timestamp": 211327200
+        "timestamp": 211327200,
+        "id": "moses-prince"
     },
     {
         "age": "11",
@@ -921,7 +1004,8 @@
         "person": "Mzimkulu Crosby Ndingane",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211500000
+        "timestamp": 211500000,
+        "id": "mzimkulu-crosby-ndingane"
     },
     {
         "age": "10",
@@ -932,7 +1016,8 @@
         "person": "Naomi van Kerke",
         "place": "Ravensmead",
         "sex": "F",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "naomi-van-kerke"
     },
     {
         "age": "15",
@@ -943,7 +1028,8 @@
         "person": "Nazeem Khan",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "nazeem-khan"
     },
     {
         "age": "48",
@@ -954,7 +1040,8 @@
         "person": "Nelson Guwa",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "nelson-guwa"
     },
     {
         "age": "20",
@@ -965,7 +1052,8 @@
         "person": "Neville James George Botha",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "neville-james-george-botha"
     },
     {
         "age": "19",
@@ -976,7 +1064,8 @@
         "person": "Nicholas May",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "nicholas-may"
     },
     {
         "age": "22",
@@ -987,7 +1076,8 @@
         "person": "Nicholas Sipho Ndunga",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "nicholas-sipho-ndunga"
     },
     {
         "age": "22",
@@ -998,7 +1088,8 @@
         "person": "Nkululo Solomon Masiba",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "nkululo-solomon-masiba"
     },
     {
         "age": "13",
@@ -1009,7 +1100,8 @@
         "person": "Noel John Adriaanse",
         "place": "Hanover Park",
         "sex": "M",
-        "timestamp": 210463200
+        "timestamp": 210463200,
+        "id": "noel-john-adriaanse"
     },
     {
         "age": "22",
@@ -1020,18 +1112,20 @@
         "person": "Norman Ndzube",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "norman-ndzube"
     },
     {
         "age": "Unknown",
         "date_of_death": "25-26/12/1976",
-        "detail": "Migrant clashes \u2013 24 people killed",
+        "detail": "Migrant clashes – 24 people killed",
         "latitude": -33.99153670437771,
         "longitude": 18.582737927391452,
         "person": "Nosipho Mboma",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "nosipho-mboma"
     },
     {
         "age": "22",
@@ -1042,7 +1136,8 @@
         "person": "Nova van der Ross",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "nova-van-der-ross"
     },
     {
         "age": "17",
@@ -1053,7 +1148,8 @@
         "person": "Owen Leukes",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 211240800
+        "timestamp": 211240800,
+        "id": "owen-leukes"
     },
     {
         "age": "24",
@@ -1064,7 +1160,8 @@
         "person": "Patrick John Daniels",
         "place": "Elsies River",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "patrick-john-daniels"
     },
     {
         "age": "35",
@@ -1075,7 +1172,8 @@
         "person": "Petrick Nzayiya",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "petrick-nzayiya"
     },
     {
         "age": "35",
@@ -1086,7 +1184,8 @@
         "person": "Phillip Moses",
         "place": "Ravensmead",
         "sex": "M",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "phillip-moses"
     },
     {
         "age": "32",
@@ -1097,7 +1196,8 @@
         "person": "Phyllis Peters",
         "place": "Athlone",
         "sex": "F",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "phyllis-peters"
     },
     {
         "age": "24",
@@ -1108,7 +1208,8 @@
         "person": "Pieter Africa",
         "place": "Montagu",
         "sex": "M",
-        "timestamp": 217634400
+        "timestamp": 217634400,
+        "id": "pieter-africa"
     },
     {
         "age": "23",
@@ -1119,7 +1220,8 @@
         "person": "Radiwaan Yasin",
         "place": "Cape Town",
         "sex": "M",
-        "timestamp": 210895200
+        "timestamp": 210895200,
+        "id": "radiwaan-yasin"
     },
     {
         "age": "34",
@@ -1130,7 +1232,8 @@
         "person": "Ralph Ronald Lee",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "ralph-ronald-lee"
     },
     {
         "age": "37",
@@ -1141,7 +1244,8 @@
         "person": "Rebecca Majeke",
         "place": "Langa",
         "sex": "F",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "rebecca-majeke"
     },
     {
         "age": "18",
@@ -1152,7 +1256,8 @@
         "person": "Reginald Charles Matheson",
         "place": "Retreat",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "reginald-charles-matheson"
     },
     {
         "age": "4 months",
@@ -1163,7 +1268,8 @@
         "person": "Richard Khalipha",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 222127200
+        "timestamp": 222127200,
+        "id": "richard-khalipha"
     },
     {
         "age": "17",
@@ -1174,7 +1280,8 @@
         "person": "Richard Mncedisi Xipa",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "richard-mncedisi-xipa"
     },
     {
         "age": "19",
@@ -1185,7 +1292,8 @@
         "person": "Robson Mvukuse",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211759200
+        "timestamp": 211759200,
+        "id": "robson-mvukuse"
     },
     {
         "age": "24",
@@ -1196,7 +1304,8 @@
         "person": "Rodney Edward Cooke",
         "place": "Bonteheuwel",
         "sex": "M",
-        "timestamp": 209772000
+        "timestamp": 209772000,
+        "id": "rodney-edward-cooke"
     },
     {
         "age": "Unknown",
@@ -1207,7 +1316,8 @@
         "person": "Ronald Carolissen",
         "place": "Stellenbosch",
         "sex": "M",
-        "timestamp": 212191200
+        "timestamp": 212191200,
+        "id": "ronald-carolissen"
     },
     {
         "age": "19",
@@ -1218,7 +1328,8 @@
         "person": "Ronald Godfrey Charles October",
         "place": "Heideveld",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "ronald-godfrey-charles-october"
     },
     {
         "age": "25",
@@ -1229,7 +1340,8 @@
         "person": "Ronald Harris",
         "place": "Silvertown",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "ronald-harris"
     },
     {
         "age": "30",
@@ -1240,7 +1352,8 @@
         "person": "Sabelo Ntlabathi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "sabelo-ntlabathi"
     },
     {
         "age": "51",
@@ -1251,7 +1364,8 @@
         "person": "Sally Jane Viljoen",
         "place": "Paarl East",
         "sex": "F",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "sally-jane-viljoen"
     },
     {
         "age": "42",
@@ -1262,7 +1376,8 @@
         "person": "Samuel Louw",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "samuel-louw"
     },
     {
         "age": "18",
@@ -1273,7 +1388,8 @@
         "person": "Sandra Joyce Adams",
         "place": "Kewtown",
         "sex": "F",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "sandra-joyce-adams"
     },
     {
         "age": "12",
@@ -1284,7 +1400,8 @@
         "person": "Sandra Pieters",
         "place": "Athlone",
         "sex": "F",
-        "timestamp": 210549600
+        "timestamp": 210549600,
+        "id": "sandra-pieters"
     },
     {
         "age": "15",
@@ -1295,7 +1412,8 @@
         "person": "Shaheed Jacobs",
         "place": "Cape Town",
         "sex": "M",
-        "timestamp": 210549600
+        "timestamp": 210549600,
+        "id": "shaheed-jacobs"
     },
     {
         "age": "19",
@@ -1306,7 +1424,8 @@
         "person": "Sidwell Tandinkosi Donti",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "sidwell-tandinkosi-donti"
     },
     {
         "age": "38",
@@ -1317,7 +1436,8 @@
         "person": "Sifanelo Kenneth Nduna",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "sifanelo-kenneth-nduna"
     },
     {
         "age": "15",
@@ -1328,7 +1448,8 @@
         "person": "Sitembiso Richard Bam",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": -1
+        "timestamp": -1,
+        "id": "sitembiso-richard-bam"
     },
     {
         "age": "29",
@@ -1339,7 +1460,8 @@
         "person": "Sithembiso Michael Tabalanka",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 221436000
+        "timestamp": 221436000,
+        "id": "sithembiso-michael-tabalanka"
     },
     {
         "age": "17",
@@ -1350,7 +1472,8 @@
         "person": "Sonnyboy Zantsi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "sonnyboy-zantsi"
     },
     {
         "age": "26",
@@ -1361,7 +1484,8 @@
         "person": "Stanley Mlamli Hlakula",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "stanley-mlamli-hlakula"
     },
     {
         "age": "17",
@@ -1372,7 +1496,8 @@
         "person": "Suleman Gasnola",
         "place": "Lansdowne",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "suleman-gasnola"
     },
     {
         "age": "32",
@@ -1383,7 +1508,8 @@
         "person": "Sydney Barnes",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 209858400
+        "timestamp": 209858400,
+        "id": "sydney-barnes"
     },
     {
         "age": "18",
@@ -1394,7 +1520,8 @@
         "person": "Sydney Gongxeka",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220572000
+        "timestamp": 220572000,
+        "id": "sydney-gongxeka"
     },
     {
         "age": "17",
@@ -1405,7 +1532,8 @@
         "person": "Talford Ntleko",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "talford-ntleko"
     },
     {
         "age": "19",
@@ -1416,7 +1544,8 @@
         "person": "Tamsanqa Michael Tshayi",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "tamsanqa-michael-tshayi"
     },
     {
         "age": "19",
@@ -1427,7 +1556,8 @@
         "person": "Thobi Jaho",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 219621600
+        "timestamp": 219621600,
+        "id": "thobi-jaho"
     },
     {
         "age": "Unknown",
@@ -1438,7 +1568,8 @@
         "person": "Tolika Mafumana",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "tolika-mafumana"
     },
     {
         "age": "45",
@@ -1449,7 +1580,8 @@
         "person": "Tutu John Lesele",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "tutu-john-lesele"
     },
     {
         "age": "Unknown",
@@ -1460,7 +1592,8 @@
         "person": "Unknown person",
         "place": "Oudtshoorn",
         "sex": "Unknown",
-        "timestamp": 211154400
+        "timestamp": 211154400,
+        "id": "unknown-person"
     },
     {
         "age": "31",
@@ -1471,7 +1604,8 @@
         "person": "Victor August",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 220831200
+        "timestamp": 220831200,
+        "id": "victor-august"
     },
     {
         "age": "18",
@@ -1482,7 +1616,8 @@
         "person": "Victor Mzwandile Nokasa",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 211672800
+        "timestamp": 211672800,
+        "id": "victor-mzwandile-nokasa"
     },
     {
         "age": "18",
@@ -1493,7 +1628,8 @@
         "person": "Victor Woukaza",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": -1
+        "timestamp": -1,
+        "id": "victor-woukaza"
     },
     {
         "age": "17",
@@ -1504,7 +1640,8 @@
         "person": "Virginia Nodada",
         "place": "Gugulethu",
         "sex": "F",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "virginia-nodada"
     },
     {
         "age": "26",
@@ -1515,7 +1652,8 @@
         "person": "Vukile Abraham Mteto",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "vukile-abraham-mteto"
     },
     {
         "age": "28",
@@ -1526,7 +1664,8 @@
         "person": "Vuyisile Wellington Zondani",
         "place": "Manenberg",
         "sex": "M",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "vuyisile-wellington-zondani"
     },
     {
         "age": "26",
@@ -1537,7 +1676,8 @@
         "person": "Vuyo Howard Ntlantsana",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "vuyo-howard-ntlantsana"
     },
     {
         "age": "23",
@@ -1548,7 +1688,8 @@
         "person": "Welili Reginald Mshudulu",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208648800
+        "timestamp": 208648800,
+        "id": "welili-reginald-mshudulu"
     },
     {
         "age": "50",
@@ -1559,7 +1700,8 @@
         "person": "Willem Botha",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "willem-botha"
     },
     {
         "age": "22",
@@ -1570,7 +1712,8 @@
         "person": "Wiseman Lutiya",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 208562400
+        "timestamp": 208562400,
+        "id": "wiseman-lutiya"
     },
     {
         "age": "45",
@@ -1581,7 +1724,8 @@
         "person": "Yvonne Dube",
         "place": "Paarl East",
         "sex": "F",
-        "timestamp": 211068000
+        "timestamp": 211068000,
+        "id": "yvonne-dube"
     },
     {
         "age": "18",
@@ -1592,7 +1736,8 @@
         "person": "Zacharia Nkangana",
         "place": "Nyanga",
         "sex": "M",
-        "timestamp": 220399200
+        "timestamp": 220399200,
+        "id": "zacharia-nkangana"
     },
     {
         "age": "18",
@@ -1603,7 +1748,8 @@
         "person": "Zizwe Zizwe",
         "place": "Gugulethu",
         "sex": "M",
-        "timestamp": 210981600
+        "timestamp": 210981600,
+        "id": "zizwe-zizwe"
     },
     {
         "age": "18",
@@ -1614,6 +1760,7 @@
         "person": "Zwelethu Sydney Gongxeka",
         "place": "Langa",
         "sex": "M",
-        "timestamp": 220485600
+        "timestamp": 220485600,
+        "id": "zwelethu-sydney-gongxeka"
     }
 ]
