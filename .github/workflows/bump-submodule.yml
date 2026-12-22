@@ -1,0 +1,36 @@
+name: Bump content submodule
+
+on:
+  push:
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout map repo
+        uses: actions/checkout@v4
+        with:
+          repository: pvanheus/1976_map_vue
+          ref: master
+          token: ${{ secrets.APP_REPO_TOKEN }}
+          submodules: recursive
+
+      - name: Point content submodule at this commit
+        run: |
+          git -C content fetch origin "$GITHUB_SHA"
+          git -C content checkout "$GITHUB_SHA"
+
+      - name: Commit and push pointer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then
+            echo "Submodule pointer already up to date"
+          else
+            git commit -m "chore: bump content submodule to ${GITHUB_SHA::7}"
+            git push origin master
+          fi
