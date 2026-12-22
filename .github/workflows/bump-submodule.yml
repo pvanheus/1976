@@ -3,6 +3,9 @@ name: Bump content submodule
 on:
   push:
     branches: [master]
+    paths:
+      - 'people/**'
+      - '1976_cape_deaths.json'
 
 permissions: {}
 
@@ -11,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout map repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: pvanheus/1976_map_vue
           ref: master
